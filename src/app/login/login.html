@@ -1,0 +1,32 @@
+<div class="container">
+
+  <div class="card">
+
+    <h2>User Login</h2>
+
+    <form (ngSubmit)="onLogin()">
+
+      <input type="email"
+             [(ngModel)]="email"
+             name="email"
+             placeholder="Enter Email"
+             required>
+
+      <input type="password"
+             [(ngModel)]="password"
+             name="password"
+             placeholder="Enter Password"
+             required>
+
+      <button type="submit">Login</button>
+
+    </form>
+
+    <p>
+      New User?
+      <a routerLink="/register">Register Here</a>
+    </p>
+
+  </div>
+
+</div>
